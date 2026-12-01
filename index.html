@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Play Ribbonwright, Twinlock Depot and Postwheel Relay. Three original browser games by sqa2022.">
+  <title>Browser games by sqa2022</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; --ink: #20291f; --muted: #495345; --line: #b8bcae; }
+    body { margin: 0; background: #f8f6f0; color: var(--ink); font: 1rem/1.55 Inter, Roboto, system-ui, sans-serif; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #064cb4; outline-offset: 5px; }
+    .wrap { max-width: 76rem; margin: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
+    header { display: flex; justify-content: space-between; align-items: baseline; padding-block: 1.2rem; border-bottom: 1px solid var(--line); }
+    header b { font-size: 1.05rem; font-weight: 700; }
+    header a { color: var(--muted); font-size: .92rem; text-underline-offset: .22em; }
+    main { padding-block: clamp(2.4rem, 5.2vw, 4.8rem) 4rem; }
+    h1 { margin: 0; font-family: "DM Serif Text", Georgia, serif; font-size: clamp(3rem, 7vw, 6.1rem); line-height: 1; letter-spacing: -.055em; font-weight: 400; }
+    .intro { margin: .8rem 0 2.15rem; max-width: 34rem; color: var(--muted); font-size: clamp(1rem, 1.7vw, 1.15rem); }
+    .games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.7vw, 2.2rem); }
+    article { min-width: 0; }
+    .cover { display: grid; place-items: center; aspect-ratio: 1; overflow: hidden; border-radius: .65rem; padding: 6%; border: 1px solid #00000010; }
+    .cover img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .loom { background: #e9deca; padding: 10%; }
+    .depot { background: #222925; }
+    .post { background: #19303c; }
+    h2 { margin: 1rem 0 .3rem; font-family: "DM Serif Text", Georgia, serif; font-size: clamp(1.7rem, 2.6vw, 2.15rem); letter-spacing: -.035em; line-height: 1.1; font-weight: 400; }
+    .desc { color: var(--muted); margin: 0 0 .7rem; }
+    .play { display: inline-block; text-underline-offset: .25em; text-decoration-thickness: 1px; font-weight: 650; }
+    .play:hover { color: #73502d; }
+    @media (max-width: 45rem) {
+      .games { grid-template-columns: 1fr; gap: 2.25rem; }
+      article { width: 100%; max-width: 32rem; margin: 0 auto; }
+      .intro { margin-bottom: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><b>sqa2022</b><a href="https://github.com/sqa2022">GitHub profile</a></header>
+    <main>
+      <h1>Browser games</h1>
+      <p class="intro">Three original HTML5 games for touch and keyboard.</p>
+      <div class="games">
+        <article id="ribbonwright">
+          <a class="cover loom" href="https://sqa2022.github.io/ribbonwright/" aria-label="Play Ribbonwright">
+            <img src="ribbonwright.png" alt="A woven pattern of coral, gold, green and purple ribbons.">
+          </a>
+          <h2>Ribbonwright</h2>
+          <p class="desc">Layer ribbons to match twelve woven patterns. At each crossing, the last ribbon sits on top.</p>
+          <a class="play" href="https://sqa2022.github.io/ribbonwright/">Play Ribbonwright <span aria-hidden="true">↗</span></a>
+        </article>
+        <article id="twinlock-depot">
+          <a class="cover depot" href="https://sqa2022.github.io/twinlock-depot/" aria-label="Play Twinlock Depot">
+            <img src="twinlock-depot.png" alt="Two warehouse tugs on opposite sides of a shutter and a pressure switch.">
+          </a>
+          <h2>Twinlock Depot</h2>
+          <p class="desc">Steer two tugs through twelve depot rooms. One turns left when the other turns right.</p>
+          <a class="play" href="https://sqa2022.github.io/twinlock-depot/">Play Twinlock Depot <span aria-hidden="true">↗</span></a>
+        </article>
+        <article id="postwheel-relay">
+          <a class="cover post" href="https://sqa2022.github.io/postwheel-relay/" aria-label="Play Postwheel Relay">
+            <img src="postwheel-relay.png" alt="A postal dial with a moving hand and a striped delivery slot.">
+          </a>
+          <h2>Postwheel Relay</h2>
+          <p class="desc">Work through eight postal routes. Tap as the hand crosses the delivery slot to stamp each parcel.</p>
+          <a class="play" href="https://sqa2022.github.io/postwheel-relay/">Play Postwheel Relay <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
